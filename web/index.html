@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba de Cors</title>
+    <style>
+        article {
+            border-radius: 8px;
+            border: 1px solid #ededed;
+            margin-bottom: 16px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        img {
+            width: 300px;
+            /* border-radius: 8px; */
+            height: auto;
+            max-width: 100%;
+        }
+
+        button {
+            width: 150px;
+            height: auto;
+        }
+    </style>
+    <script type="module">
+        fetch("http://localhost:3000/movies")
+            .then(res => res.json())
+            .then(data => console.log(data))
+
+    </script>
+</head>
+
+<body>
+    <main></main>
+</body>
+
+</html>
